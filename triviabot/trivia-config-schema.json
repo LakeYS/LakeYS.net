@@ -40,6 +40,11 @@
       "type": "number",
       "x-category": "game"
     },
+    "categories-in-channel": {
+      "description": "If enabled, the 'categories' command will show the categories in the channel rather than a DM or ephemeral message.",
+      "type": "boolean",
+      "x-category": "commands"
+    },
     "channel-whitelist": {
       "description": "If any channels are specified, the bot will only work in those channels. Can specify either a channel name or an ID. Example: \"channel-whitelist\": [ \"trivia-dev\", \"trivia-dev2\", \"261705677943209984\" ]",
       "type": "array",
@@ -191,7 +196,7 @@
     "prefix": {
       "description": "If slash commands are disabled: The prefix that users must type before each command. For example, changing this to \"!\" means users will need to type \"!help\" for the help command.",
       "type": "string",
-      "x-category": "global"
+      "x-category": "commands"
     },
     "reveal-answers": {
       "description": "When disabled, the bot will not display the anwer at the end of the round -- only which players answered correctly.",
@@ -261,7 +266,7 @@
     "use-slash-commands": {
       "description": "Whether to use Discord's rich slash commands or text-based commands.",
       "type": "boolean",
-      "x-category": "global"
+      "x-category": "commands"
     }
   }
 }
